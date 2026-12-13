@@ -17,3 +17,6 @@ back/db.sqlite3
 
 # VS Code (opcional)
 .vscode/
+
+# Archivos estáticos generados por collectstatic
+back/staticfiles/
