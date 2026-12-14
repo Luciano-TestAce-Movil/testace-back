@@ -151,6 +151,16 @@ Métrica: Funcional en pantallas desde 320px de ancho en adelante.
 Prioridad: Must Have.
 Método de verificación: Pruebas en distintos dispositivos y con el emulador de Chrome DevTools.
 
+## Gestión del proyecto
+
+El proyecto se desarrolló en equipo en la organización del curso. Este repositorio es la copia
+individual para la defensa; la gestión original está en:
+
+- [Issues](https://github.com/2do-anos-Cohorte-2025/simulador-examenes/issues)
+- [Milestones](https://github.com/2do-anos-Cohorte-2025/simulador-examenes/milestones)
+- [Tablero Kanban](https://github.com/2do-anos-Cohorte-2025/simulador-examenes/projects)
+- [Repositorio original del grupo](https://github.com/2do-anos-Cohorte-2025/simulador-examenes)
+
 
 ## Notas 
 Las actividades:
