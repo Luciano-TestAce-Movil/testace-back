@@ -10,6 +10,22 @@ Estudiantes y personas en proceso de aprendizaje autodidacta
 	Front - Angular, Bootstrap
 	Back - Django, DRF
 	BD - MySQL
+
+## Backend desplegado
+
+- URL base de la API: https://lucianotestace.pythonanywhere.com/api/
+- Panel de administración: https://lucianotestace.pythonanywhere.com/admin/
+- Hosting: PythonAnywhere (plan gratuito), base de datos SQLite.
+- Configuración por variables de entorno (ver `back/.env_modelo`):
+  `MY_SECRET_KEY`, `DB_ENGINE`, `ALLOWED_HOSTS`, `CSRF_TRUSTED_ORIGINS`.
+- En desarrollo local se usa MySQL; en producción, SQLite (`DB_ENGINE=sqlite`).
+
+### Usuarios de prueba
+
+| Rol | Email | Contraseña |
+|---|---|---|
+| Estudiante | marceloprueba@gmail.com | Prueba123 |
+	
 ## Instalación
  	Requisitos previos: Node, npm, Python 3.8 o superior, pip (gestor de paquetes), entorno virtual (venv)
 ## - 1. Front:
